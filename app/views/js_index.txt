@@ -1,0 +1,30 @@
+<script>
+    const ctx = document.getElementById('grafikTangkapan');
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: [
+                'Senin',
+                'Selasa',
+                'Rabu',
+                'Kamis',
+                'Jumat',
+                'Sabtu',
+                'Minggu'
+            ],
+            datasets: [{
+                label: 'Hasil Tangkapan (Kg)',
+                data: [
+                    500,
+                    700,
+                    450,
+                    900,
+                    650,
+                    800,
+                    550
+                ]
+            }]
+
+        }
+    }
+</script>
